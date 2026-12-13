@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!--
+  A fallback, for serving dist/ off a dumb static host. The Giraffe and
+  Photino hosts do NOT serve this file: they generate the same markup from
+  src/Hosting/IndexPage.fs, with a content hash on every asset reference.
+  Keep the two in step.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spreadsheets</title>
+  <link rel="stylesheet" href="bundle.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="bundle.js"></script>
+</body>
+</html>
